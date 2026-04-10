@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior: smooth;
+
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #111;
+    color: white;
+    flex-wrap: wrap;
+
+}
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav a:hover{
+    color: rgb(146, 210, 245);
+}
+.auth button{
+    padding: 7px 15px;
+    border: none;
+    background: rgb(128, 209, 246);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+
+}
+.auth button:hover{
+    background: rgb(21, 175, 236);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* vertically align the items like vertically top or bottom or center */
+    padding:40px 30px;
+    gap: 40px;
+}
+.hero-text{
+    max-width: 500px;
+}
+.hero h1{
+    font-size: 40px;
+}
+.hero p{
+    margin: 20px 0;
+}
+.hero button{
+    padding:10px 20px;
+    background:#111;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+}
+.hero-image{
+    max-width: 50%;
+}
+.hero-image img{
+     height:80%;
+     width:90%;
+     border-radius: 10px;
+     box-shadow: 0 0 20px #98c5ec;
+     transition: 0.3s;
+     justify-content: center;
+}
+.hero-image img:hover{
+    color: rgb(61, 232, 244);
+    cursor: pointer;
+    box-shadow: 0 0 20px #168aef;
+    transform: translateY(-5px);
+}
+.hero button{
+    cursor: pointer;
+    transition: 0.03s;
+}
+.hero button:hover{
+    background-color: gray;
+}
+.features{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 50px 40px;
+}
+.card{
+    padding:20px;
+    border-radius: 10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+    cursor: pointer;
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.pricing{
+    display: flex;
+    gap:20px;
+    padding: 50px 40px;
+    justify-content: center;
+}
+.price-card{
+    border-radius: 10px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.pricing :hover{
+    cursor: pointer;
+    box-shadow:0 4px 10px rgba(42, 167, 245, 0.1);
+
+}
+.highlight{
+    border:2px solid #00c3ff;
+}
+.testimonials{
+    padding:50px 40px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+footer{
+    background:rgb(161, 158, 158);
+    color:#fff;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:1024px){
+    .features{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .testimonials{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        padding: 10px 0;
+    }
+
+    .auth {
+        display: flex;
+        gap: 10px;
+    }
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+    .features{
+        grid-template-columns:1fr;
+    }
+    .pricing{
+        flex-direction:column;
+    }
+    .testimonials{
+        grid-template-columns:1fr;
+    }
+}
